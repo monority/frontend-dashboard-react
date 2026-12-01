@@ -19,4 +19,4 @@ Prototype with mocked business data. There is no real backend and no persisted u
 
 ## License
 
-No license file is included in this repository.
+Copyright (c) 2026 Ronan Chenu. All rights reserved. See LICENSE.
